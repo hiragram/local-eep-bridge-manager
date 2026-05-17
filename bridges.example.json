@@ -1,0 +1,14 @@
+{
+  "bridges": {
+    "github": {
+      "cwd": "/Users/rei/.openclaw/workspace/github-eep-bridge",
+      "command": ["npx", "@hiragram/github-eep-bridge"],
+      "port": 8711,
+      "portEnv": "PORT",
+      "host": "127.0.0.1",
+      "healthPath": "/healthz",
+      "envFile": "/Users/rei/.openclaw/secrets/github-eep-bridge.env",
+      "logFile": "/Users/rei/.openclaw/logs/bridges/github.log"
+    }
+  }
+}

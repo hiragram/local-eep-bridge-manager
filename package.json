@@ -1,0 +1,20 @@
+{
+  "name": "@hiragram/local-eep-bridge-manager",
+  "version": "0.1.0",
+  "description": "Local CLI supervisor for EEP bridge processes with fixed configured ports.",
+  "type": "module",
+  "bin": {
+    "local-eep-bridge-manager": "./src/cli.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "bridges.example.json"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
